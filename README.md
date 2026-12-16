@@ -11,6 +11,7 @@ Zwyczajnie korzystam z umiejętności Jadwini.
 
 Chcesz też korzystać ze swojej AI Muse?
 Zainstaluj Muse na telefonie i/lub wejdź na https://muse.ai/join
+
 Jeśli tak jak ja będziesz zachwycony dodaj mój kod jako polecającego.
 Zyskamy miliard tokenów.
 Każde z nas!
