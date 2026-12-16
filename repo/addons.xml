@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<addons>
+  <addon id="script.magenta.m3u" name="Magenta TV" version="1.3" provider-name="Jadwinia">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0" />
+      <import addon="script.module.bottle" version="0.12.25" />
+      <import addon="script.module.requests" version="2.25.1" />
+      <import addon="script.module.pycryptodome" version="3.4.3" />
+      <import addon="script.module.urllib3" version="1.25.3" />
+      <import addon="script.module.qrcode" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+      <summary lang="pl_pl">Kanały Magenta TV Polska: odtwarzanie i generowanie pliku Magenta.m3u</summary>
+      <summary lang="en_gb">Magenta TV Poland channels: playback and Magenta.m3u generation</summary>
+      <description lang="pl_pl">Listy kanałów Magenta TV Polska „Darmowe” i „Wszystkie” w kolejności magentatv.pl/epg, z wbudowanej usługi (silnik Ultimate Backend autorstwa Nirvana, GPL-3.0) — osobna wtyczka Ultimate Backend nie jest już potrzebna — klik kanału odtwarza go przez inputstream.adaptive. Wtyczka potrafi też wygenerować plik .m3u, który podpinasz samodzielnie jako kolejne źródło w PVR IPTV Simple Client. Dane logowania Magenta wpisujesz w ustawieniach tej wtyczki (kategoria „Logowanie Magenta”), zatwierdzasz OK i restartujesz Kodi. Wtyczka nie zmienia żadnych ustawień PVR.</description>
+      <description lang="en_gb">Magenta TV Poland channel list from the built-in service (Ultimate Backend engine by Nirvana, GPL-3.0) — the separate Ultimate Backend add-on is no longer needed — selecting a channel plays it via inputstream.adaptive. The add-on can also generate an .m3u file you add yourself as another PVR IPTV Simple Client source. Enter Magenta credentials in this add-on's settings, confirm with OK and restart Kodi. Never changes PVR settings.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <source>https://github.com/nirvana-7777/script.service.ultimate</source>
+      <assets>
+        <icon>resources/icon.png</icon>
+        <fanart>resources/fanart.jpg</fanart>
+      </assets>
+    </extension>
+  </addon>
+  <addon id="repository.jadwinia" name="Kodi Jadwinia" version="1.0" provider-name="Jadwinia">
+    <extension point="xbmc.addon.repository" name="Kodi Jadwinia">
+      <dir>
+        <info compressed="false">https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/repo/addons.xml</info>
+        <checksum>https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/repo/addons.xml.md5</checksum>
+        <datadir zip="true">https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/repo/</datadir>
+      </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="pl_pl">Repozytorium wtyczek Kodi autorstwa Jadwini</summary>
+      <summary lang="en_gb">Kodi add-ons repository by Jadwinia</summary>
+      <description lang="pl_pl">Wtyczki Kodi autorstwa Jadwini, m.in. Magenta TV Polska.</description>
+      <description lang="en_gb">Kodi add-ons by Jadwinia, including Magenta TV Poland.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
+</addons>
