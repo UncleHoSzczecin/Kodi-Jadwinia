@@ -1,0 +1,1147 @@
+{
+ "source": "magentatv.pl/epg",
+ "date": "2026-12-16",
+ "note": "Kolejnosc i numery jak na stronie. darmowe=true: kanal z filtra Wykupione (69).",
+ "channels": [
+  {
+   "number": 1,
+   "name": "TVP1",
+   "darmowe": true
+  },
+  {
+   "number": 2,
+   "name": "TVP2",
+   "darmowe": true
+  },
+  {
+   "number": 3,
+   "name": "TVP Warszawa",
+   "darmowe": true
+  },
+  {
+   "number": 4,
+   "name": "Polsat",
+   "darmowe": true
+  },
+  {
+   "number": 5,
+   "name": "TVN",
+   "darmowe": true
+  },
+  {
+   "number": 6,
+   "name": "TVN24",
+   "darmowe": false
+  },
+  {
+   "number": 7,
+   "name": "TVP Info",
+   "darmowe": true
+  },
+  {
+   "number": 8,
+   "name": "TV4",
+   "darmowe": true
+  },
+  {
+   "number": 9,
+   "name": "TV6",
+   "darmowe": false
+  },
+  {
+   "number": 10,
+   "name": "Super Polsat",
+   "darmowe": false
+  },
+  {
+   "number": 11,
+   "name": "Polsat2",
+   "darmowe": false
+  },
+  {
+   "number": 12,
+   "name": "TVN7",
+   "darmowe": true
+  },
+  {
+   "number": 13,
+   "name": "TV Puls",
+   "darmowe": true
+  },
+  {
+   "number": 14,
+   "name": "PULS2",
+   "darmowe": true
+  },
+  {
+   "number": 15,
+   "name": "TVP Polonia",
+   "darmowe": true
+  },
+  {
+   "number": 16,
+   "name": "TVP Rozrywka",
+   "darmowe": true
+  },
+  {
+   "number": 17,
+   "name": "TVP Sport",
+   "darmowe": true
+  },
+  {
+   "number": 18,
+   "name": "TVP Kultura",
+   "darmowe": true
+  },
+  {
+   "number": 19,
+   "name": "TVP Historia",
+   "darmowe": true
+  },
+  {
+   "number": 20,
+   "name": "TVP Dokument",
+   "darmowe": true
+  },
+  {
+   "number": 21,
+   "name": "TVP Kobieta",
+   "darmowe": true
+  },
+  {
+   "number": 22,
+   "name": "TVP ABC",
+   "darmowe": true
+  },
+  {
+   "number": 23,
+   "name": "Metro",
+   "darmowe": true
+  },
+  {
+   "number": 24,
+   "name": "Nowa TV",
+   "darmowe": false
+  },
+  {
+   "number": 25,
+   "name": "WP",
+   "darmowe": true
+  },
+  {
+   "number": 26,
+   "name": "TVP World",
+   "darmowe": true
+  },
+  {
+   "number": 27,
+   "name": "TVS",
+   "darmowe": true
+  },
+  {
+   "number": 28,
+   "name": "TVP Nauka",
+   "darmowe": true
+  },
+  {
+   "number": 29,
+   "name": "Alfa TVP",
+   "darmowe": true
+  },
+  {
+   "number": 35,
+   "name": "Tele 5",
+   "darmowe": true
+  },
+  {
+   "number": 36,
+   "name": "Polonia 1",
+   "darmowe": true
+  },
+  {
+   "number": 37,
+   "name": "Antena HD",
+   "darmowe": true
+  },
+  {
+   "number": 38,
+   "name": "Home HD",
+   "darmowe": true
+  },
+  {
+   "number": 39,
+   "name": "TVC",
+   "darmowe": true
+  },
+  {
+   "number": 41,
+   "name": "Kabaret TV",
+   "darmowe": true
+  },
+  {
+   "number": 42,
+   "name": "Pogoda24 TV",
+   "darmowe": true
+  },
+  {
+   "number": 43,
+   "name": "Telewizja Republika",
+   "darmowe": true
+  },
+  {
+   "number": 44,
+   "name": "ZERO",
+   "darmowe": true
+  },
+  {
+   "number": 45,
+   "name": "TV Trwam",
+   "darmowe": false
+  },
+  {
+   "number": 100,
+   "name": "Polsat Film",
+   "darmowe": false
+  },
+  {
+   "number": 101,
+   "name": "Polsat Seriale",
+   "darmowe": false
+  },
+  {
+   "number": 102,
+   "name": "Polsat Rodzina",
+   "darmowe": false
+  },
+  {
+   "number": 103,
+   "name": "HBO HD",
+   "darmowe": false
+  },
+  {
+   "number": 104,
+   "name": "HBO2 HD",
+   "darmowe": false
+  },
+  {
+   "number": 105,
+   "name": "HBO3 HD",
+   "darmowe": false
+  },
+  {
+   "number": 106,
+   "name": "FOX",
+   "darmowe": false
+  },
+  {
+   "number": 107,
+   "name": "Fox Comedy",
+   "darmowe": false
+  },
+  {
+   "number": 108,
+   "name": "TVN Fabuła",
+   "darmowe": false
+  },
+  {
+   "number": 109,
+   "name": "Paramount Network",
+   "darmowe": false
+  },
+  {
+   "number": 110,
+   "name": "Comedy Central",
+   "darmowe": false
+  },
+  {
+   "number": 111,
+   "name": "Polsat Comedy Central Extra",
+   "darmowe": false
+  },
+  {
+   "number": 112,
+   "name": "BBC First",
+   "darmowe": false
+  },
+  {
+   "number": 114,
+   "name": "AleKino+",
+   "darmowe": false
+  },
+  {
+   "number": 115,
+   "name": "Novelas+",
+   "darmowe": false
+  },
+  {
+   "number": 116,
+   "name": "Canal+ Premium",
+   "darmowe": false
+  },
+  {
+   "number": 117,
+   "name": "Canal+ Film",
+   "darmowe": false
+  },
+  {
+   "number": 118,
+   "name": "Canal+ 360",
+   "darmowe": false
+  },
+  {
+   "number": 119,
+   "name": "Canal+ Seriale",
+   "darmowe": false
+  },
+  {
+   "number": 120,
+   "name": "Canal+1",
+   "darmowe": false
+  },
+  {
+   "number": 121,
+   "name": "CANAL+ 4K Ultra HD",
+   "darmowe": false
+  },
+  {
+   "number": 122,
+   "name": "Stopklatka",
+   "darmowe": true
+  },
+  {
+   "number": 123,
+   "name": "ZOOM TV",
+   "darmowe": true
+  },
+  {
+   "number": 124,
+   "name": "TVP Seriale",
+   "darmowe": false
+  },
+  {
+   "number": 125,
+   "name": "TVP HD",
+   "darmowe": false
+  },
+  {
+   "number": 126,
+   "name": "Romance TV",
+   "darmowe": false
+  },
+  {
+   "number": 127,
+   "name": "AXN",
+   "darmowe": false
+  },
+  {
+   "number": 128,
+   "name": "AXN Black",
+   "darmowe": false
+  },
+  {
+   "number": 129,
+   "name": "AXN Spin",
+   "darmowe": false
+  },
+  {
+   "number": 130,
+   "name": "AXN White",
+   "darmowe": false
+  },
+  {
+   "number": 131,
+   "name": "AMC",
+   "darmowe": true
+  },
+  {
+   "number": 132,
+   "name": "Warner TV",
+   "darmowe": false
+  },
+  {
+   "number": 133,
+   "name": "Epic Drama HD",
+   "darmowe": false
+  },
+  {
+   "number": 134,
+   "name": "CTV - DLA CIEBIE",
+   "darmowe": true
+  },
+  {
+   "number": 135,
+   "name": "Filmax4K",
+   "darmowe": false
+  },
+  {
+   "number": 136,
+   "name": "Polsat Film2",
+   "darmowe": false
+  },
+  {
+   "number": 141,
+   "name": "TVC Super",
+   "darmowe": true
+  },
+  {
+   "number": 143,
+   "name": "Kino Polska HD",
+   "darmowe": false
+  },
+  {
+   "number": 200,
+   "name": "Polsat News",
+   "darmowe": false
+  },
+  {
+   "number": 201,
+   "name": "Polsat News 2",
+   "darmowe": false
+  },
+  {
+   "number": 202,
+   "name": "wPolsce24 HD",
+   "darmowe": false
+  },
+  {
+   "number": 203,
+   "name": "TVN24 BiS",
+   "darmowe": false
+  },
+  {
+   "number": 204,
+   "name": "Newsmax Polska",
+   "darmowe": false
+  },
+  {
+   "number": 205,
+   "name": "Wydarzenia 24",
+   "darmowe": false
+  },
+  {
+   "number": 206,
+   "name": "Polsat News Polityka",
+   "darmowe": false
+  },
+  {
+   "number": 207,
+   "name": "BBC World News",
+   "darmowe": false
+  },
+  {
+   "number": 208,
+   "name": "DW English",
+   "darmowe": true
+  },
+  {
+   "number": 209,
+   "name": "FRANCE24 French",
+   "darmowe": true
+  },
+  {
+   "number": 210,
+   "name": "FRANCE24 English",
+   "darmowe": true
+  },
+  {
+   "number": 211,
+   "name": "Euronews HD",
+   "darmowe": false
+  },
+  {
+   "number": 212,
+   "name": "Cnn",
+   "darmowe": false
+  },
+  {
+   "number": 214,
+   "name": "Telewizja Republika HD",
+   "darmowe": true
+  },
+  {
+   "number": 215,
+   "name": "Euronews English",
+   "darmowe": false
+  },
+  {
+   "number": 216,
+   "name": "Euronews (niemiecki)",
+   "darmowe": false
+  },
+  {
+   "number": 217,
+   "name": "Euronews (hiszpański)",
+   "darmowe": false
+  },
+  {
+   "number": 218,
+   "name": "Euronews (włoski)",
+   "darmowe": false
+  },
+  {
+   "number": 300,
+   "name": "Eurosport 1",
+   "darmowe": false
+  },
+  {
+   "number": 301,
+   "name": "Eurosport 2",
+   "darmowe": false
+  },
+  {
+   "number": 302,
+   "name": "Polsat Sport 1",
+   "darmowe": false
+  },
+  {
+   "number": 304,
+   "name": "Polsat Sport 3",
+   "darmowe": false
+  },
+  {
+   "number": 305,
+   "name": "Polsat Sport 2",
+   "darmowe": false
+  },
+  {
+   "number": 306,
+   "name": "Polsat Sport Fight",
+   "darmowe": false
+  },
+  {
+   "number": 307,
+   "name": "Polsat Games",
+   "darmowe": false
+  },
+  {
+   "number": 308,
+   "name": "Eleven Sports 1",
+   "darmowe": false
+  },
+  {
+   "number": 309,
+   "name": "Eleven Sports 2",
+   "darmowe": false
+  },
+  {
+   "number": 310,
+   "name": "Eleven Sports 3",
+   "darmowe": false
+  },
+  {
+   "number": 311,
+   "name": "Eleven Sports 4",
+   "darmowe": false
+  },
+  {
+   "number": 312,
+   "name": "Eleven Sports 1 4K",
+   "darmowe": false
+  },
+  {
+   "number": 313,
+   "name": "TVN Turbo",
+   "darmowe": false
+  },
+  {
+   "number": 314,
+   "name": "DTX",
+   "darmowe": false
+  },
+  {
+   "number": 315,
+   "name": "Canal+ Sport 5",
+   "darmowe": false
+  },
+  {
+   "number": 316,
+   "name": "Canal+ Sport",
+   "darmowe": false
+  },
+  {
+   "number": 317,
+   "name": "Canal+ Sport 2",
+   "darmowe": false
+  },
+  {
+   "number": 318,
+   "name": "Canal+ Sport 3",
+   "darmowe": false
+  },
+  {
+   "number": 319,
+   "name": "Canal+ Sport 4",
+   "darmowe": false
+  },
+  {
+   "number": 320,
+   "name": "Canal+ Extra 1",
+   "darmowe": false
+  },
+  {
+   "number": 321,
+   "name": "Canal+ Extra 2",
+   "darmowe": false
+  },
+  {
+   "number": 322,
+   "name": "Canal+ Extra 3",
+   "darmowe": false
+  },
+  {
+   "number": 323,
+   "name": "Canal+ Extra 4",
+   "darmowe": false
+  },
+  {
+   "number": 324,
+   "name": "Canal+ Extra 5",
+   "darmowe": false
+  },
+  {
+   "number": 325,
+   "name": "Canal+ Extra 6",
+   "darmowe": false
+  },
+  {
+   "number": 326,
+   "name": "Canal+ Extra 7",
+   "darmowe": false
+  },
+  {
+   "number": 327,
+   "name": "Canal+ NOW",
+   "darmowe": false
+  },
+  {
+   "number": 328,
+   "name": "Motowizja",
+   "darmowe": false
+  },
+  {
+   "number": 329,
+   "name": "Eurosport 3",
+   "darmowe": false
+  },
+  {
+   "number": 330,
+   "name": "Eurosport 4",
+   "darmowe": false
+  },
+  {
+   "number": 331,
+   "name": "Television FighTime",
+   "darmowe": false
+  },
+  {
+   "number": 332,
+   "name": "Golf Zone",
+   "darmowe": false
+  },
+  {
+   "number": 401,
+   "name": "HGTV",
+   "darmowe": false
+  },
+  {
+   "number": 402,
+   "name": "TVN Style",
+   "darmowe": false
+  },
+  {
+   "number": 403,
+   "name": "TLC",
+   "darmowe": false
+  },
+  {
+   "number": 404,
+   "name": "Food Network",
+   "darmowe": false
+  },
+  {
+   "number": 405,
+   "name": "Discovery Life",
+   "darmowe": false
+  },
+  {
+   "number": 406,
+   "name": "TTV",
+   "darmowe": true
+  },
+  {
+   "number": 407,
+   "name": "Polsat Cafe",
+   "darmowe": false
+  },
+  {
+   "number": 408,
+   "name": "Polsat Play",
+   "darmowe": false
+  },
+  {
+   "number": 409,
+   "name": "BBC Lifestyle",
+   "darmowe": false
+  },
+  {
+   "number": 410,
+   "name": "Canal+ Kuchnia",
+   "darmowe": false
+  },
+  {
+   "number": 411,
+   "name": "Canal+ Domo",
+   "darmowe": false
+  },
+  {
+   "number": 412,
+   "name": "Remonty TV",
+   "darmowe": false
+  },
+  {
+   "number": 413,
+   "name": "TVC Reality",
+   "darmowe": false
+  },
+  {
+   "number": 414,
+   "name": "Active Family",
+   "darmowe": true
+  },
+  {
+   "number": 415,
+   "name": "FashionTV UHD",
+   "darmowe": false
+  },
+  {
+   "number": 416,
+   "name": "myZen.TV 4K",
+   "darmowe": false
+  },
+  {
+   "number": 417,
+   "name": "Polsat X",
+   "darmowe": false
+  },
+  {
+   "number": 418,
+   "name": "Polsat Reality",
+   "darmowe": false
+  },
+  {
+   "number": 420,
+   "name": "TBN Polska HD",
+   "darmowe": true
+  },
+  {
+   "number": 421,
+   "name": "Xtreme TV",
+   "darmowe": true
+  },
+  {
+   "number": 501,
+   "name": "Polsat Doku",
+   "darmowe": false
+  },
+  {
+   "number": 502,
+   "name": "Discovery",
+   "darmowe": false
+  },
+  {
+   "number": 503,
+   "name": "Discovery Science",
+   "darmowe": false
+  },
+  {
+   "number": 504,
+   "name": "Discovery Historia SD",
+   "darmowe": false
+  },
+  {
+   "number": 505,
+   "name": "Animal Planet",
+   "darmowe": false
+  },
+  {
+   "number": 506,
+   "name": "Travel Channel",
+   "darmowe": false
+  },
+  {
+   "number": 507,
+   "name": "ID Investigation Discovery",
+   "darmowe": false
+  },
+  {
+   "number": 508,
+   "name": "BBC Earth",
+   "darmowe": false
+  },
+  {
+   "number": 509,
+   "name": "Planete+",
+   "darmowe": false
+  },
+  {
+   "number": 510,
+   "name": "National Geographic",
+   "darmowe": false
+  },
+  {
+   "number": 511,
+   "name": "NatGeo Wild",
+   "darmowe": false
+  },
+  {
+   "number": 512,
+   "name": "NatGeo People",
+   "darmowe": false
+  },
+  {
+   "number": 513,
+   "name": "Fokus",
+   "darmowe": false
+  },
+  {
+   "number": 514,
+   "name": "Canal+ Dokument",
+   "darmowe": false
+  },
+  {
+   "number": 515,
+   "name": "Arirang",
+   "darmowe": false
+  },
+  {
+   "number": 516,
+   "name": "History",
+   "darmowe": false
+  },
+  {
+   "number": 517,
+   "name": "History 2",
+   "darmowe": false
+  },
+  {
+   "number": 518,
+   "name": "Crime+Investigation",
+   "darmowe": false
+  },
+  {
+   "number": 519,
+   "name": "Love Nature 4K",
+   "darmowe": false
+  },
+  {
+   "number": 520,
+   "name": "Travel XP 4K",
+   "darmowe": false
+  },
+  {
+   "number": 521,
+   "name": "Museum4K",
+   "darmowe": false
+  },
+  {
+   "number": 522,
+   "name": "Polsat Viasat History HD",
+   "darmowe": false
+  },
+  {
+   "number": 523,
+   "name": "Polsat Viasat Explore HD",
+   "darmowe": false
+  },
+  {
+   "number": 524,
+   "name": "Polsat Viasat Nature HD",
+   "darmowe": false
+  },
+  {
+   "number": 526,
+   "name": "BBC Brit",
+   "darmowe": false
+  },
+  {
+   "number": 530,
+   "name": "Adventure TV",
+   "darmowe": false
+  },
+  {
+   "number": 531,
+   "name": "Show TV",
+   "darmowe": true
+  },
+  {
+   "number": 532,
+   "name": "ViDoc TV",
+   "darmowe": true
+  },
+  {
+   "number": 533,
+   "name": "ViDoc TV 4K",
+   "darmowe": false
+  },
+  {
+   "number": 600,
+   "name": "Eska TV",
+   "darmowe": false
+  },
+  {
+   "number": 601,
+   "name": "Eska Rock TV",
+   "darmowe": false
+  },
+  {
+   "number": 602,
+   "name": "Eska Extra TV",
+   "darmowe": false
+  },
+  {
+   "number": 603,
+   "name": "VOX Music TV",
+   "darmowe": false
+  },
+  {
+   "number": 604,
+   "name": "Disco Polo Music",
+   "darmowe": false
+  },
+  {
+   "number": 605,
+   "name": "Polsat Music",
+   "darmowe": false
+  },
+  {
+   "number": 606,
+   "name": "Polo TV",
+   "darmowe": false
+  },
+  {
+   "number": 607,
+   "name": "MTV Polska",
+   "darmowe": false
+  },
+  {
+   "number": 610,
+   "name": "Kino Polska Muzyka",
+   "darmowe": false
+  },
+  {
+   "number": 611,
+   "name": "Music BOX Polska",
+   "darmowe": true
+  },
+  {
+   "number": 612,
+   "name": "starstv",
+   "darmowe": true
+  },
+  {
+   "number": 613,
+   "name": "Mezzo",
+   "darmowe": false
+  },
+  {
+   "number": 615,
+   "name": "4Fun TV",
+   "darmowe": false
+  },
+  {
+   "number": 616,
+   "name": "4Fun Dance",
+   "darmowe": false
+  },
+  {
+   "number": 617,
+   "name": "Power TV",
+   "darmowe": true
+  },
+  {
+   "number": 618,
+   "name": "Nuta TV",
+   "darmowe": true
+  },
+  {
+   "number": 619,
+   "name": "Nuta Gold TV",
+   "darmowe": true
+  },
+  {
+   "number": 620,
+   "name": "Szlagier TV",
+   "darmowe": true
+  },
+  {
+   "number": 621,
+   "name": "UltraTV",
+   "darmowe": false
+  },
+  {
+   "number": 701,
+   "name": "Disney Channel",
+   "darmowe": false
+  },
+  {
+   "number": 702,
+   "name": "Disney Junior",
+   "darmowe": false
+  },
+  {
+   "number": 703,
+   "name": "Disney XD",
+   "darmowe": false
+  },
+  {
+   "number": 704,
+   "name": "Nick Junior",
+   "darmowe": false
+  },
+  {
+   "number": 705,
+   "name": "Nickelodeon",
+   "darmowe": false
+  },
+  {
+   "number": 706,
+   "name": "NickToons",
+   "darmowe": false
+  },
+  {
+   "number": 707,
+   "name": "Teennick",
+   "darmowe": false
+  },
+  {
+   "number": 708,
+   "name": "MiniMini+",
+   "darmowe": false
+  },
+  {
+   "number": 709,
+   "name": "teletoon+",
+   "darmowe": false
+  },
+  {
+   "number": 710,
+   "name": "Cbeebies",
+   "darmowe": false
+  },
+  {
+   "number": 711,
+   "name": "Da Vinci",
+   "darmowe": false
+  },
+  {
+   "number": 712,
+   "name": "Duck TV",
+   "darmowe": false
+  },
+  {
+   "number": 713,
+   "name": "Cartoon Network",
+   "darmowe": false
+  },
+  {
+   "number": 714,
+   "name": "Cartoonito",
+   "darmowe": false
+  },
+  {
+   "number": 720,
+   "name": "Top Kids",
+   "darmowe": false
+  },
+  {
+   "number": 721,
+   "name": "Junior Music",
+   "darmowe": false
+  },
+  {
+   "number": 722,
+   "name": "Junior Channel",
+   "darmowe": false
+  },
+  {
+   "number": 723,
+   "name": "4Fun Kids",
+   "darmowe": false
+  },
+  {
+   "number": 800,
+   "name": "TVP Białystok",
+   "darmowe": true
+  },
+  {
+   "number": 801,
+   "name": "TVP Bydgoszcz",
+   "darmowe": true
+  },
+  {
+   "number": 802,
+   "name": "TVP Gdańsk",
+   "darmowe": true
+  },
+  {
+   "number": 803,
+   "name": "TVP Katowice",
+   "darmowe": true
+  },
+  {
+   "number": 804,
+   "name": "TVP Kraków",
+   "darmowe": true
+  },
+  {
+   "number": 805,
+   "name": "TVP Lublin",
+   "darmowe": true
+  },
+  {
+   "number": 806,
+   "name": "TVP Łódź",
+   "darmowe": true
+  },
+  {
+   "number": 807,
+   "name": "TVP Poznań",
+   "darmowe": true
+  },
+  {
+   "number": 808,
+   "name": "TVP Rzeszów",
+   "darmowe": true
+  },
+  {
+   "number": 809,
+   "name": "TVP Szczecin",
+   "darmowe": true
+  },
+  {
+   "number": 811,
+   "name": "TVP Wrocław",
+   "darmowe": true
+  },
+  {
+   "number": 812,
+   "name": "TVP Kielce",
+   "darmowe": true
+  },
+  {
+   "number": 813,
+   "name": "TVP Opole",
+   "darmowe": true
+  },
+  {
+   "number": 814,
+   "name": "TVP Olsztyn",
+   "darmowe": true
+  },
+  {
+   "number": 815,
+   "name": "TVP Gorzów Wielkopolski",
+   "darmowe": true
+  }
+ ]
+}

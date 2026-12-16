@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.magenta.m3u\n"
+"Language: pl_pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr "Ogólne"
+
+msgctxt "#32001"
+msgid "Output file"
+msgstr "Plik wynikowy (.m3u)"
+
+msgctxt "#32002"
+msgid "Ultimate Backend address"
+msgstr "Adres usługi Ultimate Backend"
+
+msgctxt "#32003"
+msgid "Playlist variant"
+msgstr "Wariant listy"
+
+msgctxt "#32004"
+msgid "Standard (recommended)"
+msgstr "Standardowa (zalecana)"
+
+msgctxt "#32005"
+msgid "No-proxy"
+msgstr "No-proxy"
+
+msgctxt "#32006"
+msgid "Client DRM"
+msgstr "Client DRM"
+
+msgctxt "#32007"
+msgid "Download timeout (seconds)"
+msgstr "Limit czasu pobierania (sekundy)"
+
+msgctxt "#32010"
+msgid "Magenta login"
+msgstr "Logowanie Magenta"
+
+msgctxt "#32011"
+msgid "Magenta username"
+msgstr "Login Magenta"
+
+msgctxt "#32012"
+msgid "Magenta password"
+msgstr "Hasło Magenta"
+
+msgctxt "#32013"
+msgid "Save credentials to Ultimate Backend"
+msgstr "Zapisz dane logowania do Ultimate Backend"
+
+msgctxt "#32014"
+msgid "After entering your credentials, restart KODI for the add-on to work correctly"
+msgstr "Wtyczka do poprawnego działania po wpisaniu danych wymaga ponownego włączenia KODI"
+
+msgctxt "#32015"
+msgid "Quit KODI now"
+msgstr "Wyłącz teraz KODI"
+
+msgctxt "#32020"
+msgid "Usługa (zaawansowane)"
+msgstr "Usługa (zaawansowane)"
+
+msgctxt "#32021"
+msgid "Włącz Magenta TV Polska"
+msgstr "Włącz Magenta TV Polska"
+
+msgctxt "#32022"
+msgid "Port usługi"
+msgstr "Port usługi"
+
+msgctxt "#32023"
+msgid "Kod kraju"
+msgstr "Kod kraju"
+
+msgctxt "#32024"
+msgid "Login usługi"
+msgstr "Login usługi"
+
+msgctxt "#32025"
+msgid "Hasło usługi"
+msgstr "Hasło usługi"
+
+msgctxt "#32030"
+msgid "Rodzaj listy M3U dla PVR"
+msgstr "Rodzaj listy M3U dla PVR"
+
+msgctxt "#32031"
+msgid "Przez wtyczkę Magenta TV (zalecane)"
+msgstr "Przez wtyczkę Magenta TV (zalecane)"
+
+msgctxt "#32032"
+msgid "Bezpośrednie strumienie (zapasowe)"
+msgstr "Bezpośrednie strumienie (zapasowe)"

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+  <category label="32010">
+    <setting id="magentaeu_pl_username" type="text" label="32011" default=""/>
+    <setting id="magentaeu_pl_password" type="text" label="32012" option="hidden" default=""/>
+    <setting type="lsep" label="Wtyczka do poprawnego działania po wpisaniu danych wymaga ponownego włączenia KODI"/>
+    <setting id="quit_kodi" type="action" label="Wyłącz teraz KODI" option="close" action="RunScript(script.magenta.m3u,quit_kodi)"/>
+  </category>
+  <category label="32000">
+    <setting id="output_path" type="text" label="32001" default="/storage/emulated/0/Download/Magenta.m3u"/>
+    <setting id="m3u_mode" type="labelenum" label="32030" lvalues="32031|32032" default="0"/>
+    <setting id="variant" type="labelenum" label="32003" lvalues="32004|32005|32006" default="0" visible="false"/>
+    <setting id="timeout" type="slider" label="32007" default="300" range="30,30,900" option="int"/>
+    <setting id="backend_url" type="text" label="32002" default="http://127.0.0.1:7777" visible="false"/>
+    <setting id="enable_magentaeu_pl" type="bool" label="32021" default="true" visible="false"/>
+    <setting id="server_port" type="number" label="32022" default="7777" visible="false"/>
+    <setting id="magentaeu_pl_country" type="text" label="32023" default="pl" visible="false"/>
+    <setting id="magenta_username" type="text" label="32024" default="" visible="false"/>
+    <setting id="magenta_password" type="text" label="32025" option="hidden" default="" visible="false"/>
+  </category>
+</settings>

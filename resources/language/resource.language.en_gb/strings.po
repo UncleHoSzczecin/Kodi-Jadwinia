@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.magenta.m3u\n"
+"Language: en_gb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr "General"
+
+msgctxt "#32001"
+msgid "Output file"
+msgstr "Output file (.m3u)"
+
+msgctxt "#32002"
+msgid "Ultimate Backend address"
+msgstr "Ultimate Backend address"
+
+msgctxt "#32003"
+msgid "Playlist variant"
+msgstr "Playlist variant"
+
+msgctxt "#32004"
+msgid "Standard (recommended)"
+msgstr "Standard (recommended)"
+
+msgctxt "#32005"
+msgid "No-proxy"
+msgstr "No-proxy"
+
+msgctxt "#32006"
+msgid "Client DRM"
+msgstr "Client DRM"
+
+msgctxt "#32007"
+msgid "Download timeout (seconds)"
+msgstr "Download timeout (seconds)"
+
+msgctxt "#32010"
+msgid "Magenta login"
+msgstr "Magenta login"
+
+msgctxt "#32011"
+msgid "Magenta username"
+msgstr "Magenta username"
+
+msgctxt "#32012"
+msgid "Magenta password"
+msgstr "Magenta password"
+
+msgctxt "#32013"
+msgid "Save credentials to Ultimate Backend"
+msgstr "Save credentials to Ultimate Backend"
+
+msgctxt "#32014"
+msgid "After entering your credentials, restart KODI for the add-on to work correctly"
+msgstr "After entering your credentials, restart KODI for the add-on to work correctly"
+
+msgctxt "#32015"
+msgid "Quit KODI now"
+msgstr "Quit KODI now"
+
+msgctxt "#32020"
+msgid "Service (advanced)"
+msgstr "Service (advanced)"
+
+msgctxt "#32021"
+msgid "Enable Magenta TV Poland"
+msgstr "Enable Magenta TV Poland"
+
+msgctxt "#32022"
+msgid "Service port"
+msgstr "Service port"
+
+msgctxt "#32023"
+msgid "Country code"
+msgstr "Country code"
+
+msgctxt "#32024"
+msgid "Service username"
+msgstr "Service username"
+
+msgctxt "#32025"
+msgid "Service password"
+msgstr "Service password"
+
+msgctxt "#32030"
+msgid "M3U playlist type for PVR"
+msgstr "M3U playlist type for PVR"
+
+msgctxt "#32031"
+msgid "Via Magenta TV add-on (recommended)"
+msgstr "Via Magenta TV add-on (recommended)"
+
+msgctxt "#32032"
+msgid "Direct streams (fallback)"
+msgstr "Direct streams (fallback)"
