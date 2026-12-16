@@ -50,4 +50,27 @@
       </assets>
     </extension>
   </addon>
+  <addon id="script.polskie.kanaly" name="Polskie kanały darmowe" version="1.0" provider-name="Jadwinia">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+      <provides>video</provides>
+    </extension>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="pl_pl">Darmowe polskojęzyczne kanały TV: odtwarzanie, pobranie listy M3U i dodanie do PVR</summary>
+      <summary lang="en_gb">Free Polish-language TV channels: playback, M3U download and adding to PVR</summary>
+      <description lang="pl_pl">Lista 23 polskojęzycznych kanałów dostępnych za darmo i bez logowania (TV Puls, Puls 2, Euronews PL, polskie stacje lokalne i tematyczne oraz kanały FAST Rakuten TV z polskim dubbingiem lub lektorem). Kanały odtwarzasz bezpośrednio we wtyczce. Możesz też pobrać listę M3U do katalogu pobierania albo automatycznie dodać ją do PVR IPTV Simple Client jako nową, osobną instancję — istniejące instancje i źródła PVR nie są zmieniane. Lista jest pobierana z repozytorium Kodi-Jadwinia na GitHubie, więc aktualizacje listy nie wymagają aktualizacji wtyczki.</description>
+      <description lang="en_gb">23 Polish-language channels available free of charge and without login (TV Puls, Puls 2, Euronews PL, Polish local and thematic stations and Rakuten TV FAST channels with Polish dubbing or voice-over). Play channels directly in the add-on, download the M3U list, or automatically add it to PVR IPTV Simple Client as a new separate instance — existing PVR instances and sources are not changed. The list is fetched from the Kodi-Jadwinia GitHub repository, so list updates do not require an add-on update.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <source>https://github.com/UncleHoSzczecin/Kodi-Jadwinia</source>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
 </addons>
