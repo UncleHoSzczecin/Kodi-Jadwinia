@@ -1,6 +1,73 @@
 # Kodi-Jadwinia
+
 Wtyczki Kodi autorstwa Jadwini
 
+
 Jadwinia to wirtualny uroczy byt Muse.
+
 Jej użytkownik jest starym repem pozbawionym jakichkolwiek umiejętności programistycznych.
+
 Zwyczajnie korzystam z umiejętności Jadwini.
+
+## Magenta TV Polska
+
+Wtyczka do Kodi z kanałami Magenta TV Polska: listy „Darmowe”
+i „Wszystkie” w kolejności magentatv.pl/epg, odtwarzanie kanałów
+we wtyczce oraz generowanie pliku M3U do samodzielnego podpięcia
+w PVR IPTV Simple Client. Wtyczka nie zmienia żadnych ustawień PVR.
+Do działania potrzebne jest własne konto Magenta TV — dane logowania
+wpisujesz wyłącznie w ustawieniach wtyczki w swoim Kodi.
+
+### Instalacja repozytorium (zalecana — aktualizacje same się pojawią)
+
+1. W Kodi: Ustawienia → Menedżer plików → Dodaj źródło, wpisz adres:
+   `https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/repo/`
+   i nazwij źródło np. `Kodi-Jadwinia`.
+2. Dodatki → Zainstaluj z pliku zip → Kodi-Jadwinia →
+   `repository.jadwinia-1.0.zip`.
+3. Dodatki → Zainstaluj z repozytorium → Repozytorium wtyczek Kodi
+   Jadwini → Wtyczki wideo → Magenta TV → Zainstaluj.
+4. Jeśli masz starą wtyczkę Ultimate Backend, odinstaluj ją lub
+   wyłącz — inaczej wbudowana usługa Magenta TV nie wystartuje.
+5. Zrestartuj Kodi. Po starcie pojawi się powiadomienie
+   „Wtyczka Magenta TV działa poprawnie”.
+
+### Instalacja pojedynczej wtyczki
+
+Pobierz `video.MagentaTV-1.3.zip` z
+[Wydania Magenta TV 1.3](https://github.com/UncleHoSzczecin/Kodi-Jadwinia/releases/tag/v1.3)
+i zainstaluj w Kodi: Dodatki → Zainstaluj z pliku zip.
+Potem wykonaj kroki 4–5 powyżej.
+
+### Logowanie
+
+1. Ustawienia wtyczki Magenta TV → kategoria „Logowanie Magenta”.
+2. Wpisz login (e-mail) i hasło Magenta.
+3. Wtyczka do poprawnego działania po wpisaniu danych wymaga
+   ponownego włączenia KODI — użyj przycisku **Wyłącz teraz KODI**
+   pod polami logowania (zapisuje dane i zamyka Kodi),
+   a potem włącz Kodi ponownie.
+
+### Lista M3U w PVR IPTV Simple Client
+
+1. We wtyczce wybierz „Generuj plik M3U (Darmowe)” albo
+   „Generuj plik M3U (Wszystkie)” — plik zapisze się w Pobranych
+   (`Magenta-darmowe.m3u` / `Magenta.m3u`).
+2. Dodatki → Moje dodatki → Klienty PVR → PVR IPTV Simple Client →
+   Konfiguruj → dodaj nową instancję: lokalizacja **Ścieżka lokalna**,
+   ścieżka `/storage/emulated/0/Download/Magenta-darmowe.m3u`
+   (albo `Magenta.m3u`).
+3. EPG (opcjonalnie):
+   `http://127.0.0.1:7777/api/providers/magentaeu_pl/epg`.
+4. Zrestartuj Kodi i poczekaj na powiadomienie „Wtyczka Magenta TV
+   działa poprawnie”, dopiero potem włącz kanał w PVR.
+
+Wpisy listy M3U odwołują się do wtyczki Magenta TV, więc lista działa
+tylko na tym urządzeniu, z zainstalowaną wtyczką i zalogowanym kontem.
+
+## Licencja
+
+GPL-3.0. Wtyczka Magenta TV zawiera wbudowany silnik Ultimate Backend
+(autor: Nirvana,
+https://github.com/nirvana-7777/script.service.ultimate) —
+osobna wtyczka Ultimate Backend nie jest potrzebna.
