@@ -74,6 +74,49 @@ Potem wykonaj kroki 4–5 powyżej.
 Wpisy listy M3U odwołują się do wtyczki Magenta TV, więc lista działa
 tylko na tym urządzeniu, z zainstalowaną wtyczką i zalogowanym kontem.
 
+<!-- Sekcja do wstawienia w głównym README.md repozytorium Kodi-Jadwinia,
+     przed sekcją „## Licencja”. Reszta README (w tym wstęp i kod polecający)
+     zostaje bez zmian. -->
+
+## Polskie kanały darmowe
+
+Wtyczka do Kodi z 23 polskojęzycznymi kanałami telewizyjnymi dostępnymi
+za darmo, bez logowania: TV Puls i Puls 2, Euronews po polsku, polskie
+stacje lokalne i tematyczne (m.in. TV Trwam, TBN Polska, Super Express TV,
+EWTN Poland) oraz kanały FAST Rakuten TV z polskim dubbingiem lub lektorem.
+Język każdego kanału zweryfikowano na próbkach audio; kanały
+niepolskojęzyczne usunięto.
+
+Wtyczka odtwarza kanały, pobiera listę M3U i dodaje ją automatycznie
+do PVR IPTV Simple Client jako nową instancję.
+
+### Instalacja
+
+- **Z repozytorium (zalecana):** zainstaluj repozytorium Kodi Jadwini
+  według instrukcji przy wtyczce Magenta TV powyżej, potem w Kodi:
+  Dodatki → Zainstaluj z repozytorium → Repozytorium wtyczek Kodi
+  Jadwini → Wtyczki wideo → Polskie kanały darmowe → Zainstaluj.
+- **Pojedyncza wtyczka:** pobierz `video.PolskieKanaly-1.0.zip`
+  z [wydania Polskie kanały darmowe 1.0](https://github.com/UncleHoSzczecin/Kodi-Jadwinia/releases/tag/polskie-kanaly-v1.0)
+  i zainstaluj w Kodi: Dodatki → Zainstaluj z pliku zip.
+
+### Sama lista M3U (bez wtyczki)
+
+Listę można też podpiąć bezpośrednio w PVR IPTV Simple Client jako
+ścieżkę zdalną:
+
+`https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/polskie-kanaly-darmowe.m3u`
+
+Nagłówki User-Agent/Referer są zapisane w formacie Kodi (po znaku `|`),
+więc lista działa bez dodatkowej konfiguracji.
+
+### Uwagi
+
+- To stałe, publicznie dostępne streamy nadawców i platform FAST, bez
+  tokenów sesyjnych i bez kanałów płatnych. Nadawca może jednak zmienić
+  adres streamu lub zakończyć kanał — wtedy lista wymaga aktualizacji.
+- Pełna lista kanałów: [README-polskie-kanaly.md](README-polskie-kanaly.md).
+
 ## Licencja
 
 GPL-3.0. Wtyczka Magenta TV zawiera wbudowany silnik Ultimate Backend
