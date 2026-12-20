@@ -74,10 +74,6 @@ Potem wykonaj kroki 4–5 powyżej.
 Wpisy listy M3U odwołują się do wtyczki Magenta TV, więc lista działa
 tylko na tym urządzeniu, z zainstalowaną wtyczką i zalogowanym kontem.
 
-<!-- Sekcja do wstawienia w głównym README.md repozytorium Kodi-Jadwinia,
-     przed sekcją „## Licencja”. Reszta README (w tym wstęp i kod polecający)
-     zostaje bez zmian. -->
-
 ## Polskie kanały darmowe
 
 Wtyczka do Kodi z 23 polskojęzycznymi kanałami telewizyjnymi dostępnymi
@@ -116,6 +112,39 @@ więc lista działa bez dodatkowej konfiguracji.
   tokenów sesyjnych i bez kanałów płatnych. Nadawca może jednak zmienić
   adres streamu lub zakończyć kanał — wtedy lista wymaga aktualizacji.
 - Pełna lista kanałów: [README-polskie-kanaly.md](README-polskie-kanaly.md).
+
+## Hedwig Odtwarzacz dla Kodi
+
+Wtyczka programowa do Kodi: wykrywa płytę DVD-Video włożoną do
+zewnętrznego napędu DVD na USB i każe Kodi ją zagrać własnym
+odtwarzaczem DVD — z menu płyty, wyborem języków i rozdziałami.
+
+### ⚠️ Ważne wymaganie
+
+Wtyczka widzi płytę tylko wtedy, gdy **system sam montuje napęd DVD**
+(płyta widoczna jako pliki). Wiele boxów z Android TV — między innymi
+Play Box i Vectra — **nie montuje płyt DVD**, bo ich system nie
+obsługuje formatu płyt. Na takim boxie wtyczka płyty nie zobaczy
+i nic nie zagra, mimo że napęd działa.
+
+Na takie boxy jest nasza aplikacja
+**[Hedwig Odtwarzacz](https://github.com/UncleHoSzczecin/HedwigTV)**
+z rodziny Hedwig TV: czyta płytę sama, bezpośrednio z napędu USB,
+i podaje film do odtwarzacza VLC. Działa też samodzielnie, bez
+launchera Hedwig TV. Gdzie system montuje płyty sam (np. komputer),
+wtyczka Kodi działa samodzielnie.
+
+### Instalacja
+
+- **Z repozytorium (zalecana):** zainstaluj repozytorium Kodi Jadwini
+  według instrukcji przy wtyczce Magenta TV powyżej, potem w Kodi:
+  Dodatki → Zainstaluj z repozytorium → Repozytorium wtyczek Kodi
+  Jadwini → Dodatki programowe → Hedwig Odtwarzacz dla Kodi →
+  Zainstaluj.
+- **Pojedyncza wtyczka:** pobierz `script.hedwigdvd-1.0.zip` z
+  katalogu `repo/script.hedwigdvd/` tego repozytorium i zainstaluj
+  w Kodi: Dodatki → Zainstaluj z pliku zip.
+- Pełny opis: [README-odtwarzacz-kodi.md](README-odtwarzacz-kodi.md).
 
 ## Licencja
 

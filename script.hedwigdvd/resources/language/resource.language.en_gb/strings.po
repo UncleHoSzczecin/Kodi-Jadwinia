@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.hedwigdvd\n"
+"Report-Msgid-Bugs-To: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_gb\n"
+
+msgctxt "#30000"
+msgid "Play a disc automatically when it is inserted"
+msgstr ""
+
+msgctxt "#30001"
+msgid "Additional search path (optional)"
+msgstr ""
+
+msgctxt "#30002"
+msgid "On: a newly inserted DVD-Video disc starts playing right away, straight into the disc menu. Off: Hedwig DVD asks first (Play / Later)."
+msgstr ""
+
+msgctxt "#30003"
+msgid "Extra folder to scan for VIDEO_TS discs, besides USB volumes and Kodi video sources. Leave empty in most cases."
+msgstr ""
+
+msgctxt "#30100"
+msgid "General"
+msgstr ""
+
+msgctxt "#30201"
+msgid "A DVD-Video disc was detected. Play it now?"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Play"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Later"
+msgstr ""
+
+msgctxt "#30204"
+msgid "No DVD disc detected."
+msgstr ""
+
+msgctxt "#30205"
+msgid "Insert a DVD-Video disc into the USB drive and wait until Android mounts it. Hedwig DVD looks for a VIDEO_TS folder on mounted volumes."
+msgstr ""
+
+msgctxt "#30206"
+msgid "Detected DVD discs"
+msgstr ""
+
+msgctxt "#30207"
+msgid "Something is already playing - not interrupting."
+msgstr ""

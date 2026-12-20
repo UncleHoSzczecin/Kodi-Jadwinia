@@ -73,4 +73,24 @@
       </assets>
     </extension>
   </addon>
+  <addon id="script.hedwigdvd" name="Hedwig Odtwarzacz dla Kodi" version="1.0" provider-name="Jadwinia &amp; uncleho">
+    <requires>
+      <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="default.py">
+      <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+      <summary lang="en_gb">Detects a DVD-Video disc in a USB drive and lets Kodi play it with its menus. Needs the system to mount the disc — see the description</summary>
+      <summary lang="pl_pl">Wykrywa płytę DVD-Video w napędzie USB i każe Kodi ją zagrać razem z menu płyty. Wymaga, by system montował płytę — czytaj opis</summary>
+      <description lang="en_gb">Hedwig DVD watches mounted volumes for a DVD-Video disc (a VIDEO_TS folder with VIDEO_TS.IFO), e.g. from an external USB DVD drive. When a new disc appears, it either starts playback automatically or asks first — see the add-on settings. Playback itself is done entirely by Kodi's own DVD player, so the disc's menus, language selection, chapters and copy-protected (CSS) discs work exactly as in Kodi. The add-on does not play anything by itself and does not touch your existing sources or settings. IMPORTANT — before you install: this add-on can only see a disc when the system itself mounts the DVD drive, i.e. the disc is visible as files. Many Android TV boxes (including Play Box and Vectra) do NOT mount DVD discs, because their system has no support for the disc format — on such a box this add-on will never see the disc and will not play anything, even though the drive itself works. For such boxes use our Hedwig Player app from the Hedwig TV family (https://github.com/UncleHoSzczecin/HedwigTV): it reads the disc itself, directly from the USB drive, without the system, and serves the film to the VLC player. Hedwig Player also works on its own, without the Hedwig TV launcher.</description>
+      <description lang="pl_pl">Hedwig DVD obserwuje zamontowane woluminy w poszukiwaniu płyty DVD-Video (katalog VIDEO_TS z plikiem VIDEO_TS.IFO), na przykład z zewnętrznego napędu DVD na USB. Gdy pojawi się nowa płyta, wtyczka albo od razu zaczyna odtwarzanie, albo najpierw pyta — według ustawień wtyczki. Samo odtwarzanie wykonuje w całości własny odtwarzacz DVD Kodiego, więc menu płyty, wybór języków, rozdziały i płyty chronione (CSS) działają dokładnie tak jak w Kodi. Wtyczka niczego sama nie odtwarza i nie rusza Twoich istniejących źródeł ani ustawień. WAŻNE — zanim zainstalujesz: ta wtyczka widzi płytę tylko wtedy, gdy system sam zamontuje napęd DVD, czyli płyta jest widoczna jako pliki. Wiele boxów z Android TV (między innymi Play Box i Vectra) NIE montuje płyt DVD, bo ich system nie obsługuje formatu płyt — na takim boxie ta wtyczka płyty nie zobaczy i nic nie zagra, choć sam napęd działa. Na takie boxy jest nasza aplikacja Hedwig Odtwarzacz z rodziny Hedwig TV (https://github.com/UncleHoSzczecin/HedwigTV): czyta płytę sama, bezpośrednio z napędu USB, bez udziału systemu, i podaje film do odtwarzacza VLC. Hedwig Odtwarzacz działa też samodzielnie, bez launchera Hedwig TV.</description>
+      <platform>all</platform>
+      <license>GPL-3.0-only</license>
+      <assets>
+        <icon>resources/icon.png</icon>
+      </assets>
+    </extension>
+  </addon>
 </addons>

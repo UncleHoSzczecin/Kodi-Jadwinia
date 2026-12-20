@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="1">
+  <section id="script.hedwigdvd">
+    <category id="general" label="30100">
+      <group id="1">
+        <setting id="autoplay" type="boolean" label="30000" help="30002">
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="custom_path" type="string" label="30001" help="30003">
+          <default/>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string"/>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>

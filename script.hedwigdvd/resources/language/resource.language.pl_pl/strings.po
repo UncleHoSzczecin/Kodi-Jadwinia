@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: script.hedwigdvd\n"
+"Report-Msgid-Bugs-To: \n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: pl_pl\n"
+
+msgctxt "#30000"
+msgid "Play a disc automatically when it is inserted"
+msgstr "Odtwarzaj płytę automatycznie po jej włożeniu"
+
+msgctxt "#30001"
+msgid "Additional search path (optional)"
+msgstr "Dodatkowa ścieżka przeszukiwania (opcjonalnie)"
+
+msgctxt "#30002"
+msgid "On: a newly inserted DVD-Video disc starts playing right away, straight into the disc menu. Off: Hedwig DVD asks first (Play / Later)."
+msgstr "Włączone: nowo włożona płyta DVD-Video od razu zaczyna grać, prosto w menu płyty. Wyłączone: Hedwig DVD najpierw pyta (Odtwórz / Później)."
+
+msgctxt "#30003"
+msgid "Extra folder to scan for VIDEO_TS discs, besides USB volumes and Kodi video sources. Leave empty in most cases."
+msgstr "Dodatkowy katalog przeszukiwany w poszukiwaniu płyt VIDEO_TS, obok woluminów USB i źródeł wideo Kodi. W większości przypadków zostaw puste."
+
+msgctxt "#30100"
+msgid "General"
+msgstr "Ogólne"
+
+msgctxt "#30201"
+msgid "A DVD-Video disc was detected. Play it now?"
+msgstr "Wykryto płytę DVD-Video. Odtworzyć teraz?"
+
+msgctxt "#30202"
+msgid "Play"
+msgstr "Odtwórz"
+
+msgctxt "#30203"
+msgid "Later"
+msgstr "Później"
+
+msgctxt "#30204"
+msgid "No DVD disc detected."
+msgstr "Nie wykryto płyty DVD."
+
+msgctxt "#30205"
+msgid "Insert a DVD-Video disc into the USB drive and wait until Android mounts it. Hedwig DVD looks for a VIDEO_TS folder on mounted volumes."
+msgstr "Włóż płytę DVD-Video do napędu USB i poczekaj, aż Android ją zamontuje. Hedwig DVD szuka katalogu VIDEO_TS na zamontowanych woluminach."
+
+msgctxt "#30206"
+msgid "Detected DVD discs"
+msgstr "Wykryte płyty DVD"
+
+msgctxt "#30207"
+msgid "Something is already playing - not interrupting."
+msgstr "Coś już jest odtwarzane — nie przerywam."
