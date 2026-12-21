@@ -73,7 +73,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.hedwigdvd" name="Hedwig odtwarzacz DVD dla Kodi" version="1.2" provider-name="Jadwinia">
+  <addon id="script.hedwigdvd" name="Hedwig odtwarzacz DVD dla Kodi" version="1.2.1" provider-name="Jadwinia">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
     </requires>
