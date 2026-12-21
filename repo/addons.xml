@@ -73,7 +73,7 @@
       </assets>
     </extension>
   </addon>
-  <addon id="script.hedwigdvd" name="Hedwig odtwarzacz DVD dla Kodi" version="1.1" provider-name="Jadwinia">
+  <addon id="script.hedwigdvd" name="Hedwig odtwarzacz DVD dla Kodi" version="1.2" provider-name="Jadwinia">
     <requires>
       <import addon="xbmc.python" version="3.0.0"/>
     </requires>
@@ -82,18 +82,18 @@
     </extension>
     <extension point="xbmc.service" library="service.py" start="login"/>
     <extension point="xbmc.addon.metadata">
-      <summary lang="en_gb">Detects a DVD-Video disc in a USB drive and plays it in Kodi. Requires the Hedwig Player app (APK)</summary>
-      <summary lang="pl_pl">Wykrywa płytę DVD-Video w napędzie USB i odtwarza ją w Kodi. Wymaga APK: Hedwig Odtwarzacz</summary>
-      <description lang="en_gb">The add-on detects a DVD-Video disc in a USB drive and plays it in Kodi, with the disc's own menus.
+      <summary lang="en_gb">Detects a DVD-Video disc in a USB drive and plays it in Kodi - also through the Hedwig Player app</summary>
+      <summary lang="pl_pl">Wykrywa płytę DVD-Video w napędzie USB i odtwarza ją w Kodi — także przez aplikację Hedwig Odtwarzacz</summary>
+      <description lang="en_gb">The add-on detects a DVD-Video disc in a USB drive and plays it in Kodi.
 
-  Requires the APK: Hedwig Player (an Android app, available from the HedwigTV repository on GitHub).
+  When the system mounts the disc itself, Kodi plays it directly. On most boxes the system does not mount the disc - then the add-on asks the Hedwig Player app for help: the app reads the disc from the drive, and the film plays in Kodi.
 
-  On most boxes the system does not mount a DVD disc by itself — the disc is then visible only in the Hedwig Player app, and this add-on will not see it.</description>
-      <description lang="pl_pl">Wtyczka wykrywa płytę DVD-Video w napędzie USB i odtwarza ją w Kodi razem z menu płyty.
+  Requires the APK: Hedwig Player (an Android app, available from the HedwigTV repository on GitHub).</description>
+      <description lang="pl_pl">Wtyczka wykrywa płytę DVD-Video w napędzie USB i odtwarza ją w Kodi.
 
-  Wymaga APK: Hedwig Odtwarzacz (aplikacja na Androida, do pobrania z repozytorium HedwigTV na GitHubie).
+  Gdy system sam zamontuje płytę, gra ją bezpośrednio Kodi. Na większości boksów system płyty nie montuje — wtedy wtyczka prosi o pomoc aplikację Hedwig Odtwarzacz: aplikacja czyta płytę z napędu, a film gra w Kodi.
 
-  Na większości boksów system sam nie montuje płyty DVD — wtedy płyta jest widoczna tylko w aplikacji Hedwig Odtwarzacz, a ta wtyczka jej nie zobaczy.</description>
+  Wymaga APK: Hedwig Odtwarzacz (aplikacja na Androida, do pobrania z repozytorium HedwigTV na GitHubie).</description>
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <assets>
