@@ -30,7 +30,7 @@ wpisujesz wyłącznie w ustawieniach wtyczki w swoim Kodi.
 ### Instalacja repozytorium (zalecana — aktualizacje same się pojawią)
 
 1. W Kodi: Ustawienia → Menedżer plików → Dodaj źródło, wpisz adres:
-   `https://raw.githubusercontent.com/UncleHoSzczecin/Kodi-Jadwinia/main/repo/`
+   `https://unclehoSzczecin.github.io/Kodi-Jadwinia/repo/`
    i nazwij źródło np. `Kodi-Jadwinia`.
 2. Dodatki → Zainstaluj z pliku zip → Kodi-Jadwinia →
    `repository.jadwinia-1.0.zip`.
@@ -43,9 +43,12 @@ wpisujesz wyłącznie w ustawieniach wtyczki w swoim Kodi.
 
 ### Instalacja pojedynczej wtyczki
 
-Pobierz `video.MagentaTV-1.3.zip` z
+Pobierz `script.magenta.m3u-1.3.zip` z
 [Wydania Magenta TV 1.3](https://github.com/UncleHoSzczecin/Kodi-Jadwinia/releases/tag/v1.3)
 i zainstaluj w Kodi: Dodatki → Zainstaluj z pliku zip.
+Jeśli Kodi nie widzi pobranego pliku, sprawdź w ustawieniach
+Androida: Aplikacje → Kodi → Uprawnienia → Pliki i multimedia →
+„Zawsze zezwalaj”.
 Potem wykonaj kroki 4–5 powyżej.
 
 ### Logowanie
