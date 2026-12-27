@@ -101,27 +101,4 @@
       </assets>
     </extension>
   </addon>
-  <addon id="plugin.video.canalplusjadwinia" name="Canal+" version="0.2.0" provider-name="Jadwinia">
-    <requires>
-      <import addon="xbmc.python" version="3.0.0"/>
-      <import addon="inputstream.adaptive" version="21.0.0"/>
-    </requires>
-    <extension point="xbmc.python.pluginsource" library="default.py">
-      <provides>video</provides>
-    </extension>
-    <extension point="xbmc.service" library="service.py" start="login"/>
-    <extension point="xbmc.addon.metadata">
-      <summary lang="pl_PL">Kanały Canal+ Polska: odtwarzanie i generowanie pliku CanalPlus.m3u</summary>
-      <summary lang="en_GB">Canal+ Poland channels: playback and CanalPlus.m3u generation</summary>
-      <description lang="pl_PL">Kanały TV na żywo Canal+ Polska w kolejności serwisu — klik kanału odtwarza go przez InputStream Adaptive (Widevine); osiągalna jakość zależy od poziomu Widevine urządzenia. Wtyczka potrafi też wygenerować plik .m3u, który podpinasz samodzielnie jako kolejne źródło w PVR IPTV Simple Client. Logowanie przez passId pobrany z przeglądarki (DevTools → Sieć → createToken → Ładunek → passId) — wklejasz go raz w ustawieniach wtyczki, potem wtyczka sama przechowuje i odświeża sesję. Wtyczka nie zmienia żadnych ustawień PVR.</description>
-      <description lang="en_GB">Canal+ Poland live TV channels in the service's own order — selecting a channel plays it via InputStream Adaptive (Widevine); the achievable quality depends on the device's Widevine level. The add-on can also generate an .m3u file you add yourself as another PVR IPTV Simple Client source. Sign-in uses a passId taken from the browser (DevTools → Network → createToken → Payload → passId), pasted once in the add-on's settings; the add-on then stores and refreshes the session itself. The add-on never changes PVR settings.</description>
-      <disclaimer lang="pl_PL">Wtyczka wymaga własnego, aktywnego konta Canal+. passId trzymaj dla siebie - nie wysyłaj go nikomu.</disclaimer>
-      <platform>all</platform>
-      <license>GPL-3.0-or-later</license>
-      <assets>
-        <icon>resources/icon.png</icon>
-        <fanart>resources/fanart.jpg</fanart>
-      </assets>
-    </extension>
-  </addon>
 </addons>

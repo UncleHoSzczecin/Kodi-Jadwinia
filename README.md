@@ -77,67 +77,6 @@ Potem wykonaj kroki 4–5 powyżej.
 Wpisy listy M3U odwołują się do wtyczki Magenta TV, więc lista działa
 tylko na tym urządzeniu, z zainstalowaną wtyczką i zalogowanym kontem.
 
-## Canal+
-
-Wtyczka do Kodi z kanałami Canal+ Polska na żywo: lista kanałów
-w kolejności serwisu, odtwarzanie kanałów we wtyczce oraz
-generowanie pliku M3U do samodzielnego podpięcia w PVR IPTV Simple
-Client. Wtyczka nie zmienia żadnych ustawień PVR.
-Do działania potrzebne jest własne, aktywne konto Canal+.
-
-Przetestowano na: Vectra SDMC DV8981-KPV, Android TV 14,
-Kodi 21.2 Omega — logowanie i odtwarzanie na żywo potwierdzone
-2026-12-27.
-
-### Instalacja
-
-- **Z repozytorium (zalecana):** zainstaluj repozytorium Kodi Jadwini
-  według instrukcji przy wtyczce Magenta TV powyżej, potem w Kodi:
-  Dodatki → Zainstaluj z repozytorium → Repozytorium wtyczek Kodi
-  Jadwini → Wtyczki wideo → Canal+ → Zainstaluj.
-- **Pojedyncza wtyczka:** pobierz
-  `plugin.video.canalplusjadwinia-0.2.0.zip`
-  z [wydania Canal+ 0.2.0](https://github.com/UncleHoSzczecin/Kodi-Jadwinia/releases/tag/canalplus-v0.2.0)
-  i zainstaluj w Kodi: Dodatki → Zainstaluj z pliku zip.
-
-### Logowanie
-
-Logowanie loginem i hasłem w serwisie Canal+ już nie działa,
-dlatego wtyczka korzysta z identyfikatora passId pobranego raz
-z zalogowanej przeglądarki:
-
-1. Zaloguj się na canalplus.pl w przeglądarce na komputerze.
-2. Otwórz narzędzia deweloperskie (F12) → zakładka Sieć (Network).
-3. Odśwież stronę i znajdź żądanie `createToken`; w jego ładunku
-   (Payload) jest pole `passId` — skopiuj jego wartość.
-4. W Kodi: Ustawienia wtyczki Canal+ → kategoria „Logowanie Canal+” →
-   wklej passId i zatwierdź.
-
-passId wklejasz tylko raz — potem wtyczka sama przechowuje
-i odświeża sesję. passId to klucz do Twojego konta: trzymaj go dla
-siebie i nie wysyłaj nikomu. Wylogowanie się na stronie Canal+ albo
-wygaśnięcie sesji oznacza, że pobranie passId trzeba będzie
-powtórzyć.
-
-### Lista M3U w PVR IPTV Simple Client
-
-1. We wtyczce wybierz „Generuj plik M3U” — plik `CanalPlus.m3u`
-   zapisze się w Pobranych.
-2. Dodatki → Moje dodatki → Klienty PVR → PVR IPTV Simple Client →
-   Konfiguruj → dodaj nową instancję: lokalizacja **Ścieżka lokalna**,
-   ścieżka `/storage/emulated/0/Download/CanalPlus.m3u`.
-
-Wpisy listy M3U odwołują się do wtyczki Canal+, więc lista działa
-tylko na tym urządzeniu, z zainstalowaną wtyczką i zalogowanym
-kontem.
-
-### Jakość obrazu
-
-Odtwarzanie idzie przez InputStream Adaptive (Widevine), a osiągalna
-jakość zależy od poziomu Widevine urządzenia — o tym decyduje
-serwis, nie wtyczka. Na przetestowanym boxie Vectra SDMC DV8981-KPV
-(Widevine L1) kanały grają w rozdzielczości do 1920x1080.
-
 ## Polskie kanały darmowe
 
 Wtyczka do Kodi z 23 polskojęzycznymi kanałami telewizyjnymi dostępnymi
